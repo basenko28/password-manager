@@ -1,4 +1,6 @@
-package passwordmanager;
+package passwordmanager.cli;
+
+import passwordmanager.VaultStorage;
 //2026
 
 import java.io.EOFException;

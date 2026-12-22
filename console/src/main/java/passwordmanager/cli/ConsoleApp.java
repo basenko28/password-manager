@@ -1,4 +1,8 @@
-package passwordmanager;
+package passwordmanager.cli;
+
+import passwordmanager.PasswordEntry;
+import passwordmanager.PasswordManager;
+import passwordmanager.VaultStorage;
 
 import javax.crypto.AEADBadTagException;
 import java.io.EOFException;

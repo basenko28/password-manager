@@ -1,4 +1,4 @@
-package passwordmanager;
+package passwordmanager.cli;
 
 import java.io.Console;
 import java.io.EOFException;
